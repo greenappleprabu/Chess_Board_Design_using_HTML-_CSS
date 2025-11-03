@@ -1,0 +1,75 @@
+            *
+            {
+                margin: 0px;
+            }
+            #outerbox
+            {
+                width: 100%;
+                background: green;
+            }
+            #innerbox
+            {
+                width: 90%;
+                height: 200px;
+                background: orange;
+                margin: 0px auto;
+                border-radius: 20px 20px 0px 0px;
+            }
+            #content
+            {
+                height:701px;
+                width: 90%;
+                background: white;
+                margin: 0px auto;
+                padding-top: 60px;
+            }
+            
+            
+            
+            #footer
+            {
+                width: 90%;
+                background: orange;
+                margin: 0px auto;
+                border-radius: 0px 0px 20px 20px;
+            }
+            #header
+            {
+                height: 160px;
+                width: 100%;
+                background-color: pink;
+                border-radius: 20px 20px 0px 0px;
+            }
+            #header h1
+            {
+                color: blue;
+                text-align: center;
+                line-height: 160px;
+            }
+            #menu
+            {
+                height: 40px;
+                width: 100%;
+                 background: purple;
+            }
+            #menu li
+            {
+                list-style: none;
+                float: left;
+            }
+            #menu li a
+            {
+                text-decoration: none;
+                padding: 0px 50px;
+                color:white;
+                line-height: 40px;
+            }
+            #menu li a:hover
+            {
+                background: yellow;
+                color:red;
+                display: block;
+                border-radius: 20px;
+                font-weight: bold;
+                font-size: 20px;
+            }
